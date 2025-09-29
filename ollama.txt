@@ -1,0 +1,11 @@
+ollama'yi download et:
+https://ollama.com/download
+
+install et
+
+
+sonrasinda cmd terminalde:
+
+ollama run llama3.2
+
+yazin ve calistirin
